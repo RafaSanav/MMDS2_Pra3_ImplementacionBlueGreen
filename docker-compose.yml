@@ -1,0 +1,30 @@
+services: 
+  blue:
+    #Imagen del contenedor, en este caso usamos nginx
+    image: nginx    
+
+    #Nombre del contenedor
+    container_name: blue_app  
+
+    #Volumes, docker hace que el contenido de ./blue aparezca en usr/share/nginx/htm
+    # De esta forma, nginx va a mostrar lo que tengamos en ./blue (html, css, etc)
+    volumes: 
+      - ./blue:/usr/share/nginx/html    
+
+  green:
+    image: nginx
+    container_name: green_app
+    volumes: 
+      - ./green:/usr/share/nginx/html
+  nginx: 
+    image: nginx
+    container_name: nginx_proxy
+    volumes: 
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+    # Puertos donde va a correr nuestro proxy
+    ports:                                          
+     - "8080:80"
+    # Este depende de blue y green, por lo que iniciara primero esos
+    depends_on:                                     
+      - blue
+      - green

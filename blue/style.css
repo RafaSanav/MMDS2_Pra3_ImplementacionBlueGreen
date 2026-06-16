@@ -1,0 +1,561 @@
+@import url('https://fonts.googleapis.com/css2?family=Tourney:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&family=Tourney:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap');
+
+body {
+    background: #000201;
+    background: linear-gradient(90deg, rgba(0, 2, 1, 1) 0%, rgba(0, 33, 14, 1) 40%, rgba(0, 33, 14, 1) 60%, rgba(0, 2, 1, 1) 100%);
+}
+
+.glowing-text {
+    text-shadow: 
+    0 0 7px rgba(0, 255, 106, 0.16),
+    0 0 10px rgba(0, 255, 106, 0.16),
+    0 0 10px rgba(0, 255, 106, 0.16),
+    0 0 10px rgba(0, 233, 97, 0.411);
+}
+.glowing-text-red {
+    text-shadow: 
+    0 0 7px rgba(146, 0, 0, 0.16),
+    0 0 10px rgba(206, 2, 2, 0.16),
+    0 0 10px rgba(206, 2, 2, 0.16),
+    0 0 10px rgba(255, 0, 0, 0.8);
+}
+.glowing-text-white {
+    text-shadow: 
+    0 0 7px rgba(131, 131, 131, 0.16),
+    0 0 10px rgba(203, 204, 203, 0.16),
+    0 0 10px rgba(198, 201, 199, 0.16),
+    0 0 10px rgba(200, 202, 201, 0.16);
+}
+.neon-green{
+    border: #00FF6A 4px solid;
+    box-shadow: 0px 4px 20px 10px rgba(0, 146, 61, 0.16);
+}
+.neon-red {
+    border: #F68C8C 4px solid;
+    box-shadow: 0px 4px 20px 10px rgba(146, 0, 0, 0.3);
+}
+
+.header {
+    height: 10%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.Title {
+    width: fit-content;
+    height: fit-content;
+    font-family: Tourney;
+    font-size: 3.5em;
+}
+.title-green {
+    color: #00923D;
+}
+.title-red{
+    color: #b90000;
+}
+.title-white {
+    color: #fff;
+}
+.body {
+    height: 85%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.form {
+    margin-left: 34%;
+    font-family: Exo;
+    width: 30%;
+    border: #00923D 3px dotted;
+    height: 100%;
+    box-shadow: 0px 8px 20px 10px rgba(0, 146, 61, 0.16);
+}
+.form-r {
+    margin-left: 34%;
+    font-family: Exo;
+    width: 30%;
+    border: #00923D 3px dotted;
+    height: 100%;
+    box-shadow: 0px 8px 20px 10px rgba(0, 146, 61, 0.16);
+}
+
+.bodyReg {
+    display: flex;
+    flex-direction: row;
+
+
+}
+
+.users {
+    margin-left: 10%;
+    font-family: Exo;
+    width: 20%;
+    border: #00ff6a 3px solid;
+    height: 100%;
+    box-shadow: 0px 8px 20px 10px rgba(0, 146, 61, 0.16);
+}
+.users h1 {
+    padding-left: 20%;
+    font-size: 1.5rem;
+    text-shadow: 
+    0 0 7px rgba(0, 146, 61, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16);
+}
+.users li{
+    color: #8CF6B8;
+    font-size: 0.8em;
+    font-style: italic;
+}
+
+
+
+.icon {
+    height: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.icon.register {
+    height: 45%;
+} 
+.icon img {
+    height: 80%;
+    margin: auto 0;
+    filter: drop-shadow(0px 8px 20px  rgba(0, 146, 61, 0.4)) ;
+}
+.description {
+    height: 10%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.div-description {
+    width: 60%;
+    font-family: Exo;
+}
+.div-description.login {
+    width: 70%;
+    margin-left: 10%;
+}
+.div-description h1 {
+    margin: 0;
+    padding: 0;
+    text-shadow: 
+    0 0 7px rgba(0, 146, 61, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16);
+    
+}
+
+.title2 {
+    font-size: 0.9em;
+    color: #00C452;
+    font-weight: bolder;
+}
+.title3 {
+    color: #8CF6B8;
+    font-size: 0.8em;
+    font-style: italic;
+}
+
+.title2.login {
+    font-size: 1.1em;
+    color: #00C452;
+    font-weight: bolder;
+    font-style: italic;
+}
+.title3.login {
+    color: #8CF6B8;
+    font-size: 0.8em;
+    font-style: italic;
+}
+
+.data {
+    height: 40%;
+}
+
+.data.register {
+    height: 20%;
+    margin-top: 3%;
+}
+
+
+.div-input-textos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10%;
+    padding: 5% 7%;
+    align-items: center;
+    justify-items: center;
+}
+
+.data.register .div-input-textos {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding-bottom: 0;
+}
+
+.contenedor-input {
+    width: 100%;
+}
+.contenedor-input.login {
+    width: 50%;
+    padding-left: 15%;
+}
+.contenedor-input input {
+    width: 100%;
+    margin-bottom: 5%;
+    background-color: transparent;
+    border: #00FF6A 4px solid;
+    box-shadow: 0px 4px 20px 10px rgba(0, 146, 61, 0.16);
+    padding: 2% 5%;
+
+  
+    font-family: Exo;
+    color: #00FF6A;
+    font-weight: bolder;
+    font-style: italic;
+    text-shadow: 
+    0 0 7px rgba(0, 146, 61, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16);
+    
+    
+}
+.input-text {
+    text-transform: uppercase;
+}
+.contenedor-input input::placeholder {
+    font-family: Exo;
+    color: rgba(132, 187, 155, 0.8);
+    font-weight: bolder;
+    font-style: italic;
+    text-shadow: 
+    0 0 7px rgba(0, 146, 61, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16);
+}
+
+.div-inputs-radiobuttons {
+    height: 20%;
+}
+
+.radiobuttons-radio {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0% 5%;
+}
+
+.radiobuttons-header {
+    margin-left: 5%;
+    font-size: 1.2em;
+}
+
+.radiobutton {
+    flex: 1;
+    justify-content:end;
+    font-family: Exo;
+    color: rgba(132, 187, 155, 0.8);
+    font-weight: bolder;
+    font-style: italic;
+    font-size: 1em;
+    text-shadow: 
+    0 0 7px rgba(0, 146, 61, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16);
+
+}
+
+.radiobutton input {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #8CF6B8;
+  transition: 0.2s all linear;
+  margin-top: -2px;
+  margin-right: 5px;
+  position: relative;
+  top: 4px;
+}
+.radiobutton label{
+    margin-top: 10px;
+}
+
+.radiobutton input:checked {
+    
+    background-color: #8CF6B8;
+}
+
+.div-errortext {
+    
+    height: 8%;
+    margin-top: 5%;
+    flex: 1;
+    justify-content:end;
+    font-family: Exo;
+    color: rgba(255, 186, 186, 0.8);
+    font-weight: bolder;
+    font-style: italic;
+    font-size: 0.45em;
+    text-align: center;
+    text-shadow: 
+    0 0 7px rgba(146, 0, 0, 0.16),
+    0 0 10px rgba(206, 2, 2, 0.16),
+    0 0 10px rgba(206, 2, 2, 0.16),
+    0 0 10px rgba(255, 0, 0, 0.8);
+
+}
+
+.div-errortext.login{
+    margin-top: 1%;
+    
+}
+
+
+#errorText {
+    display: none;
+}
+.div-errortext.login h1{
+    font-size: 1.65em;
+    margin-left: 10%;
+}
+.div-input-button {
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+.div-input-button input{
+    margin-top: 20%;
+    background-color: #006329;
+    color: #ADFECF;
+    font-weight: bolder;
+    font-size: 1em;
+    text-shadow: 
+    0 0 7px rgba(0, 146, 61, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16);
+    border: #00FF6A 4px solid;
+    box-shadow: 0px 4px 20px 10px rgba(0, 146, 61, 0.16);
+}
+.div-input-button.login{
+    
+    align-items: start;
+    margin-left: 20%;
+    display: flex;
+    flex-direction: row;
+}
+.div-input-button.login input{
+    margin-top: 0;
+    font-size: 0.7em;
+    font-weight: bolder;
+    font-family: Exo;
+    font-style: italic;
+    padding: 6% 10%;
+    padding-right: 15%;
+}
+.div-inicia-sesion {
+    height: 2%;
+}
+.div-inicia-sesion.login{
+    margin-top: 15%;
+}
+.div-inicia-sesion h1{
+    margin-top: 5%;
+    margin-left: 3%;
+    color: #ADFECF;
+    font-weight: bolder;
+    font-style: italic;
+    font-size: 0.8em;
+    text-shadow: 
+    0 0 7px rgba(0, 146, 61, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16),
+    0 0 10px rgba(2, 206, 87, 0.16);
+}
+.div-inicia-sesion a{
+    color:#00C452;
+}
+
+.footer h1{
+    font-family: Exo;
+
+    margin-left: 3%;
+    color: white;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 1em;
+    text-shadow: 
+    0 0 7px rgba(131, 131, 131, 0.16),
+    0 0 10px rgba(203, 204, 203, 0.16),
+    0 0 10px rgba(198, 201, 199, 0.16),
+    0 0 10px rgba(200, 202, 201, 0.16);
+}
+
+/* MAIN */
+.main{
+    margin: 0;
+}
+.div-body.main {
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+}
+.sidebar{
+
+    height: 100%;
+    width: 25%;
+    margin: 0;
+    border-left: 0;
+    border-top: 0;
+    border-bottom: 0;
+    margin: 0;
+
+
+}
+.sidebar-title {
+    width: 100%;
+    height: 8%;
+}
+.sidebar-title-div {
+    margin: 0 auto;
+    width: fit-content;
+    height: 100%;
+}
+.sidebar-title-div span{
+    width: 100%;
+    text-align: center;
+    font-size: 2.5rem;
+    font-family: Tourney;
+}
+.sidebar-img{
+    width: 100%;
+    height: 25%;
+}
+.sidebar-img img{
+    margin: 0 12%;
+    height: 100%;
+}
+.sidebar-desc{
+    width: 100%;
+    height: 10%;
+}
+.sidebar-desc h1{
+    width: 85%;
+    font-size: 1.5rem;
+    margin: 0 10% 0 13%;
+    color: #ADFECF;
+    font-style: italic;
+}
+.sidebar-btn {
+    width: 100%;
+    height: 10%;
+    margin-top: 10%;
+}
+.sidebar-btn-div{
+    width: 80%;
+    background-color: #006329;
+    margin: 0 auto;
+    height: fit-content;
+    padding:3% 1%;
+}
+.sidebar-btn-div h1{
+    font-size: 1rem;
+    font-style: italic;
+    color: #ADFECF;
+    text-align: center;
+    margin: auto 0;
+    height: fit-content;
+}
+.sidebar-cerrar {
+    margin-top: 35%;
+    width: 100%;
+    height: 7%;
+}
+.sidebar-cerrar-div{
+    width: 80%;
+    background-color: transparent;
+    margin: 0 auto;
+    height: fit-content;
+    padding:3% 1%;
+}
+.sidebar-cerrar-div h1{
+    font-size: 1rem;
+    font-style: italic;
+    color: #F68C8C;
+    text-align: center;
+    margin: auto 0;
+    height: fit-content;
+}
+.sidebar-footer{
+    margin-top: 19%;
+    width: 100%;
+    height: fit-content;
+}
+.sidebar-footer h1{
+    font-family: Exo;
+    font-size: 0.9em;
+    font-style: normal;
+    font-weight: 300;
+    font-family: Exo;
+    width: 100%;
+    text-align: center;
+}
+
+.bandeja-content{
+    width: 75%;
+    font-family: Exo;
+    color: #B0F0CB;
+}
+.bandeja-title {
+    height: 10%;
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 1%;
+}
+.bandeja-title h1{
+    font-style: italic;
+    font-size: 3em;
+    margin-top: 1%;
+    
+}
+.bandeja-table {
+    height: 75%;
+    width: 90%;
+    margin: 0 auto;
+}
+.tabla {
+    width: 100%;
+}
+.data-footer {
+    margin: 0 auto;
+    height: fit-content;
+    width: 90%;
+    margin-top: 3%;
+}
+.data-footer h1{
+    font-family: Doto;
+    font-weight: 300;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
